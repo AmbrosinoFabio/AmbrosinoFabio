@@ -8,6 +8,7 @@
 [![Status](https://img.shields.io/badge/STATUS-LEARNING-0891b2?style=for-the-badge&labelColor=312e81)](#-journey)
 [![Riffologia](https://img.shields.io/github/last-commit/AmbrosinoFabio/riffologia?style=for-the-badge&color=7c3aed&labelColor=312e81&label=Riffologia)](https://github.com/AmbrosinoFabio/riffologia)
 [![Diritti al Lavoro](https://img.shields.io/github/last-commit/AmbrosinoFabio/diritti-al-lavoro?style=for-the-badge&color=7c3aed&labelColor=312e81&label=Diritti%20al%20Lavoro)](https://github.com/AmbrosinoFabio/diritti-al-lavoro)
+[![Marketing Prompt](https://img.shields.io/github/last-commit/AmbrosinoFabio/marketing-prompt?style=for-the-badge&color=7c3aed&labelColor=312e81&label=Marketing%20Prompt)](https://github.com/AmbrosinoFabio/marketing-prompt)
 [![Dragon Ball](https://img.shields.io/github/last-commit/AmbrosinoFabio/dragon-ball?style=for-the-badge&color=7c3aed&labelColor=312e81&label=Dragon%20Ball)](https://github.com/AmbrosinoFabio/dragon-ball)
 [![Italia Explorer](https://img.shields.io/github/last-commit/AmbrosinoFabio/Italia-explorer?style=for-the-badge&color=7c3aed&labelColor=312e81&label=Italia%20Explorer)](https://github.com/AmbrosinoFabio/Italia-explorer)
 [![My CV](https://img.shields.io/github/last-commit/AmbrosinoFabio/cv-fabio-ambrosino?style=for-the-badge&color=7c3aed&labelColor=312e81&label=My%20CV)](https://github.com/AmbrosinoFabio/cv-fabio-ambrosino)
@@ -122,6 +123,16 @@ An Italian-language guide to workers' rights in Italy, from contracts and pay to
 - **Goal:** explain a complex topic clearly, with reliable sources and no trackers
 - **What I learned:** structuring a site with many pages, generating menus and the search index with a Python script, writing accessible and responsive layouts
 - **Stack:** HTML · CSS · vanilla JavaScript · Python
+
+### 💬 [Marketing Prompt](https://github.com/AmbrosinoFabio/marketing-prompt)
+
+A free library of 72 digital marketing prompts for Claude and other AI assistants, in English and Italian: SEO, ads, email, social media, personas, strategy and analytics. Each prompt has fields to fill in and a live preview; 24 are adapted from openly licensed sources and credit them. A private "My prompts" space saves your own prompts in the browser, and the home page shows news updated every day by a GitHub Actions workflow.
+
+**[🔗 Live site](https://ambrosinofabio.github.io/marketing-prompt/)** · [Run locally](https://github.com/AmbrosinoFabio/marketing-prompt#download-and-use-it-on-your-computer)
+
+- **Goal:** turn what I'm studying in digital marketing into a practical tool, with clear licensing for every source
+- **What I learned:** writing structured prompts, automating content updates with GitHub Actions, saving and exporting user data without a server, keyboard shortcuts and a command palette
+- **Stack:** HTML · CSS · vanilla JavaScript · Python · GitHub Actions
 
 </details>
 
