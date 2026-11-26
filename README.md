@@ -47,7 +47,7 @@ Alongside e-commerce, I'm still learning front-end development with HTML, CSS an
 
 - **Store owner · 3 years** — I ran a physical shop entirely on my own: from renovating the premises and obtaining every permit, to sourcing stock from wholesalers with my own van, through to retail sales and visual merchandising. I also set up and ran the store's e-commerce on Shopify.
 - **Web development · in progress** — I'm attending a Web Development course and have built the front-end projects below using HTML, CSS and vanilla JavaScript.
-- **E-commerce and digital marketing · in progress** — A structured study path based on video courses from Simplilearn and Semrush, leading to their certificates and to the Google Skillshop exams for GA4, Google Ads Search and Shopping Ads.
+- **E-commerce and digital marketing · in progress** — A structured study path based on video courses from Simplilearn and Semrush, leading to their certificates and to the Google Skillshop exams for GA4, Google Ads Search and Shopping Ads. First milestone reached: the [Simplilearn certificate in Digital Marketing Fundamentals](#-education-and-certifications) (November 2026).
 - **Portfolio project · in progress** — An online store for a real local business, built with WordPress (in development locally with WordPress Studio), covering the full workflow: product catalog, product page SEO, a Google Ads Search campaign plan, email automations, Merchant Center feed review and user testing, ending in a case study.
 
 <br>
@@ -170,7 +170,7 @@ A website for discovering Italian cities, with destination cards, an interactive
 
 ### 📄 [My CV](https://github.com/AmbrosinoFabio/cv-fabio-ambrosino)
 
-A personal web page presenting my resume: professional profile, skills, work experience and education.
+A personal web page presenting my resume: professional profile, skills, work experience, education and certificates.
 
 **[🔗 Live demo](https://ambrosinofabio.github.io/cv-fabio-ambrosino/index.html)** · [Run locally](https://github.com/AmbrosinoFabio/cv-fabio-ambrosino#running-locally)
 
@@ -190,8 +190,20 @@ An online store for a real local business, built with WordPress and currently in
 
 ## 🎓 Education and Certifications
 
+**🏅 Latest certificate**
+
+<div align="center">
+
+<a href="assets/certificate-digital-marketing.jpg"><img src="assets/certificate-digital-marketing.jpg" alt="Simplilearn SkillUp certificate of completion: Introduction to Digital Marketing Fundamentals" width="520"/></a>
+
+**Introduction to Digital Marketing Fundamentals** · Simplilearn SkillUp · 24 November 2026<br>
+<sub>Certificate code 11075650</sub>
+
+</div>
+
 **Completed**
 
+- Simplilearn SkillUp — Introduction to Digital Marketing Fundamentals (November 2026)
 - High School Diploma — Art Institute, Grottaminarda
 - SAB License — Food and Beverage Service
 - HACCP Certificate — Food Safety
@@ -200,7 +212,7 @@ An online store for a real local business, built with WordPress and currently in
 **In progress**
 
 - Udemy — Web Development
-- Simplilearn SkillUp — Digital Marketing Fundamentals, Facebook Marketing & Advertising, YouTube and Video Marketing, Advanced Email Marketing, Fundamentals of Mailchimp, Digital Marketing Strategy
+- Simplilearn SkillUp — Facebook Marketing & Advertising, YouTube and Video Marketing, Advanced Email Marketing, Fundamentals of Mailchimp, Digital Marketing Strategy
 - Semrush Academy — SEO, Social Media Marketing, Content Marketing
 - Google Skillshop — Google Analytics 4, Google Ads Search, Shopping Ads
 
